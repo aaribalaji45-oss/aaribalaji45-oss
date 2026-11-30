@@ -127,7 +127,7 @@ Analyze hospital financial performance, patient volume and departmental trends t
 
 **Business Value:** Monitor revenue, evaluate departmental performance and identify patient demand patterns.
 
-<a href="https://github.com/aaribalaji45-oss/hospital-analysis">
+<a href="https://github.com/aaribalaji45-oss/Hospital-Data-Analytics-Dashboard">
   <img src="https://img.shields.io/badge/Explore_Case_Study-0077B6?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
