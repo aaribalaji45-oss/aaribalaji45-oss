@@ -146,7 +146,19 @@ graph LR
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=aaribalaji45-oss&theme=tokyo-night&hide_border=true"/>
+</p>---
+
+## 🐍 Contribution Snake Animation
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aaribalaji45-oss/aaribalaji45-oss/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aaribalaji45-oss/aaribalaji45-oss/output/github-snake.svg"/>
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/aaribalaji45-oss/aaribalaji45-oss/output/github-snake.svg"/>
+  </picture>
 </p>
+
+---
 
 ---
 
